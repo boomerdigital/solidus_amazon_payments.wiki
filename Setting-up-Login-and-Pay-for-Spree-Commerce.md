@@ -48,13 +48,13 @@ bundle exec rails g spree_social:install
 ## Registering Your Site
 You will need to create an Amazon Payments account and register your site with this extension. There is a special [sign up link](https://sellercentral.amazon.com/hz/me/sp/signup?solutionProviderOptions=lwa%3Bmws-acc%3B&marketplaceId=AGWSWK15IEJJ7&solutionProviderToken=AAAAAQAAAAEAAAAQw%2B2XzpFj2GWN0gTo0twkdAAAAHAcjkEL%2FdK5mKZbaJyrLpiWRmzHCLnC5eLDc8TlCy4aHUaagtgrQcxbsBRi5Y3xsRv1jXEP2QFuCAniHYcBxE%2FpbFnuBaEBPHBANejgd8xYL4fBX8Fz3I9%2Fl5bmIYBWyvSCEP8MPJQ6KKCNwPGcV%2FDN&solutionProviderId=A31NP5KFHXSFV1) for associating your account to Spree Commerce
 
-![image](https://cloud.githubusercontent.com/assets/6445334/17443569/4e940c7e-5b09-11e6-994b-8b182657bd8e.png)
+![image](https://cloud.githubusercontent.com/assets/6445334/17443771/7518f048-5b0a-11e6-85d2-a09ba114b837.png)
 
 From there, follow these steps:
 1. Click the Get Started! button to start the process.
 2. On the Welcome screen enter your Legal Name, click the User Agreement checkbox, and then click the Continue button.
 
-![image](https://cloud.githubusercontent.com/assets/6445334/17443583/60b489ce-5b09-11e6-8394-950051c11bff.png)
+![image](https://cloud.githubusercontent.com/assets/6445334/17443786/94e57cf2-5b0a-11e6-8bb9-60a745be68a4.png)
 
 3. On the next screen, there are several fields to fill out:
 * **Application Name:** Enter the name of your website that you’d like displayed when a consumer logs in.
