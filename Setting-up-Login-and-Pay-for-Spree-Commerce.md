@@ -1,3 +1,6 @@
+* [About Amazon Login and Pay](##aboutamazonloginandpay)
+
+
 ## About Amazon Login and Pay
 The extension adds two components to your Spree Commerce installation:
 * a **Login** module that allows customers to seamlessly register and login using their Amazon account.
