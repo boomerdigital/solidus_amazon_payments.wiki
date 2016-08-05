@@ -66,14 +66,14 @@ From there, follow these steps:
 _NOTE: You can always find these keys in your Amazon account dashboards, as well._
 6. Click the **Continue to Seller Central** button to finish your registration and complete your store setup.
 7. If you would like your store’s logo to appear on the Amazon Login screen:
-  a. Make sure ‘Login with Amazon’ is selected from the pull-down at the top of the page.
-  b. At the bottom of the **Application Information** section, click the Edit button.
-  c. Next to **Logo Image**, click the **Choose File** button and select a 150px by 150px PNG image of your logo.
-  d. Click the **Save** button to save your changes.
+  * Make sure ‘Login with Amazon’ is selected from the pull-down at the top of the page.
+  * At the bottom of the **Application Information** section, click the Edit button.
+  * Next to **Logo Image**, click the **Choose File** button and select a 150px by 150px PNG image of your logo.
+  * Click the **Save** button to save your changes.
 8. Next, you’ll need to flesh out your store details:
-  a. Select one of the ‘Amazon Payments Advanced’ options from the pull-down at the top of the page. (Doesn’t matter which.)
-  b. From the **Settings** menu in the upper-right corner, select **Account Info**.
-  c. Fill out the **Seller Information** section, which is used for customer-facing emails.
-  d. In the **Legal Entity** section, you’ll need to supply your tax identity information. (Click the **Launch Interview Wizard** link, if you haven’t supplied this information already.)
-  e. In the **Deposit Method** section, click the **Add** button to the right to add your bank account you your seller account.
+  * Select one of the ‘Amazon Payments Advanced’ options from the pull-down at the top of the page. (Doesn’t matter which.)
+  * From the **Settings** menu in the upper-right corner, select **Account Info**.
+  * Fill out the **Seller Information** section, which is used for customer-facing emails.
+  * In the **Legal Entity** section, you’ll need to supply your tax identity information. (Click the **Launch Interview Wizard** link, if you haven’t supplied this information already.)
+  * In the **Deposit Method** section, click the **Add** button to the right to add your bank account you your seller account.
 9. Once you’ve filled everything out, head back to the Magento admin page to configure the extension.
