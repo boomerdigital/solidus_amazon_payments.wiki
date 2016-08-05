@@ -1,4 +1,4 @@
-* [About Amazon Login and Pay](##aboutamazonloginandpay)
+* [About Amazon Login and Pay](#about-amazon-login-and-pay)
 
 
 ## About Amazon Login and Pay
