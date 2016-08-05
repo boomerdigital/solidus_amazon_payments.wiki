@@ -77,3 +77,39 @@ _NOTE: You can always find these keys in your Amazon account dashboards, as well
   * In the **Legal Entity** section, you’ll need to supply your tax identity information. (Click the **Launch Interview Wizard** link, if you haven’t supplied this information already.)
   * In the **Deposit Method** section, click the **Add** button to the right to add your bank account you your seller account.
 9. Once you’ve filled everything out, head back to the Magento admin page to configure the extension.
+
+## Configuring the Extension
+Setting up Amazon Login & Pay allows your customers to login with their Amazon credentials and use any payment methods or contact information they have stored in their Amazon account. You can configure Login & Pay from the Spree administrative pages
+
+Lets start by logging into you Spree admin
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17443835/d6671672-5b0a-11e6-844b-f031769673c3.png)
+
+You can access your Amazon configuration through the Configuration tab in your Spree dashboard
+
+Click **Configuration** to start
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17443860/f9b55e54-5b0a-11e6-9c25-7072610dcde6.png)
+
+### Configuring Login with Amazon
+
+Login with Amazon allows you to let Amazon users login to your site using their Amazon credentials. Lets start by adding Amazon as a Social Authentication Method
+
+From the configuration screen, click **Social Authentication Methods** *
+*this requires that you have installed the spree_social gem
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17443904/3095eec0-5b0b-11e6-94e6-1fc5f9876c83.png)
+
+From the next screen, you will need to add a new authentication method, start by clicking the **New Authentication Method** button in the top right
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17443940/5773402e-5b0b-11e6-89c2-aa85937a716e.png)
+
+The next screen lets you add an authentication provider, select **Amazon** from the drop down list
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17443948/6ce17f7a-5b0b-11e6-8a14-9f1d16b5f785.png)
+
+On this screen you will need to add your keys for Login with Amazon that can be found in your seller central account at [seller.amazoncentral.com](https://sellercentral.amazon.com/gp/homepage.html). See instructions later in this guide for where to get the appropriate keys for these settings.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17444002/b9795380-5b0b-11e6-87cc-047d385b5928.png)
+
+Here you can enter your **API KEY** and **API SECRET**. These values correspond to your Login with Amazon **Client ID** and **Client Secret** in [Seller Central](https://sellercentral.amazon.com/gp/homepage.html)
