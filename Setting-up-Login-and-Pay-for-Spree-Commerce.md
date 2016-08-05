@@ -17,3 +17,25 @@ Login and Pay for Spree Commerce follows standard order and payment flows for th
 more information see [https://guides.spreecommerce.com/user/](https://guides.spreecommerce.com/user/) on how to manage your orders and payment state in Spree commerce.
 
 _Note: Amazon Login and Pay is not the same as Checkout by Amazon (CBA) or Amazon Flexible Payment Service (FPS). If you have accounts with either of these older services, you’ll still need to register for a new Login and Pay account to use this service._
+
+## Installing the Extension
+In order to install the extension, you’ll first need to ensure that you meet the following prerequisites:
+* You’re using Spree Commerce version XXXXXXX
+* SSL is installed on your site and active on your checkout and login pages.
+
+Assuming the prerequisites are met, follow these steps to install the extension:
+
+1. Add spree_amazon_payments to your Gemfile:
+```code
+gem 'spree_amazon_payments', github: 'amzn/spree_pay_with_amazon', branch: ‘23stable’
+gem ‘spree_social’, github: ‘spreecontrib/spree_social’, branch: ‘23stable’
+```
+
+2. Bundle your dependencies and run the installation generator:
+```code
+bundle
+bundle exec rails g spree_amazon_payments:install
+bundle exec rails g spree_social:install
+```
+
+3. Be sure to answer ‘Y’ to any installation prompts about running db migrations.
