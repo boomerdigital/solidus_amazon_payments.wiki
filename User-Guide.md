@@ -125,9 +125,7 @@ Now, when buyers login to your site using their amazon account, an account will 
 
 ## Configuring Amazon Payments
 
-To add Amazon as a payment method, you will need to
-* Add Amazon as a new payment method under **Payment Methods** in your Spree configuration
-* Add the appropriate keys under **Amazon Settings** in your Spree configuration
+To add Amazon as a payment method, you will need to add Amazon as a new payment method under **Payment Methods** in your Spree configuration and the appropriate keys.
 
 ### Adding a Payment Method
 
@@ -137,3 +135,20 @@ To begin, select **Payment Methods** from the right sidebar in your Spree admini
 Next, click the **New Payment Method** button in the top right. From the drop down list select **Spree::Gateway::Amazon**.
 ![image](https://cloud.githubusercontent.com/assets/6445334/17491179/8204626c-5d74-11e6-9301-1d508557afd3.png)
 
+![image](https://cloud.githubusercontent.com/assets/6445334/17496252/69e29cc4-5d8a-11e6-9cb8-8fa6177703ba.png)
+
+On this configuration page you will need to specify:
+* **Name** - a common name for this payment method.
+* **Description** - a description for this payment method
+* **Environment** - the environment you are targeting
+* **Display** - where you would like Amazon Payments to be used, available values are:
+  * **Both** - show on front and back end (to buyers and administrators)
+  * **Front End** - only show on the front end and disable any backend functionality. This option
+should not be used
+  * **Back End** - do not show buyers the Pay with Amazon button on checkout, but provide the
+ability to manage captures and refunds on the back end. Useful for testing purposes or when
+protecting buyers from accidentally using Amazon Payments before you are ready
+* **Auto Capture**
+  * If set to yes, the funds will be captured at the time of purchase.
+* **Active** - Disables the functionality completely.
+When finished, click **Create** to save the new payment method. After creating initially Amazon client information fields will be available.
