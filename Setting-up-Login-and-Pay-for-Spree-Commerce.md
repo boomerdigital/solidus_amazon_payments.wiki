@@ -1,7 +1,8 @@
 * [About Amazon Login and Pay](#about-amazon-login-and-pay)
 * [Installing the Extension](#installing-the-extension)
 * [Registering Your Site](#registering-your-site)
-
+* [Configuring the Extension](#configuring-login-with-amazon)
+* [Configuring Amazon Payments](#configuring-amazon-payments)
 
 ## About Amazon Login and Pay
 The extension adds two components to your Spree Commerce installation:
@@ -113,3 +114,26 @@ On this screen you will need to add your keys for Login with Amazon that can be 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17444002/b9795380-5b0b-11e6-87cc-047d385b5928.png)
 
 Here you can enter your **API KEY** and **API SECRET**. These values correspond to your Login with Amazon **Client ID** and **Client Secret** in [Seller Central](https://sellercentral.amazon.com/gp/homepage.html)
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17490917/3a6b20fe-5d73-11e6-8619-8883eb27695b.png)
+
+Enter your values for these keys, select the environment you wish to target with this added social authentication method and select whether it should be enabled immediately by setting **Active** to yes or no.
+At this point, your site will allow users to login to your site using their Amazon account.
+
+_What does this mean?_
+Now, when buyers login to your site using their amazon account, an account will be created in the **Users** table in your Spree backend. This will tie orders to this user and capture their email address should you want to market to them at a later date
+
+## Configuring Amazon Payments
+
+To add Amazon as a payment method, you will need to
+* Add Amazon as a new payment method under **Payment Methods** in your Spree configuration
+* Add the appropriate keys under **Amazon Settings** in your Spree configuration
+
+### Adding a Payment Method
+
+To begin, select **Payment Methods** from the right sidebar in your Spree administration page.
+![image](https://cloud.githubusercontent.com/assets/6445334/17491140/55c56cdc-5d74-11e6-81b9-e944b1c9d6df.png)
+
+Next, click the **New Payment Method** button in the top right. From the drop down list select **Spree::Gateway::Amazon**.
+![image](https://cloud.githubusercontent.com/assets/6445334/17491179/8204626c-5d74-11e6-9301-1d508557afd3.png)
+
