@@ -143,12 +143,26 @@ On this configuration page you will need to specify:
 * **Environment** - the environment you are targeting
 * **Display** - where you would like Amazon Payments to be used, available values are:
   * **Both** - show on front and back end (to buyers and administrators)
-  * **Front End** - only show on the front end and disable any backend functionality. This option
-should not be used
-  * **Back End** - do not show buyers the Pay with Amazon button on checkout, but provide the
-ability to manage captures and refunds on the back end. Useful for testing purposes or when
-protecting buyers from accidentally using Amazon Payments before you are ready
+  * **Front End** - only show on the front end and disable any backend functionality. This option should not be used
+  * **Back End** - do not show buyers the Pay with Amazon button on checkout, but provide the ability to manage captures and refunds on the back end. Useful for testing purposes or when protecting buyers from accidentally using Amazon Payments before you are ready
 * **Auto Capture**
   * If set to yes, the funds will be captured at the time of purchase.
 * **Active** - Disables the functionality completely.
+
 When finished, click **Create** to save the new payment method. After creating initially Amazon client information fields will be available.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17496820/f24067c0-5d8c-11e6-9186-df39934d7a23.png)
+
+These are:
+* Server
+  * This should be either test or live depending on where you are running the plugin
+* Test Mode
+  * A flag for setting a sandbox mode in the Amazon Payments plugin that allows you to perform test orders without capturing real funds. You will need to create test buyer accounts associated with your Amazon Payments account in Seller Central. See this [video](https://www.youtube.com/watch?v=QvyKkKHBzUc) for more information on test buyer accounts.
+* Client ID
+  * The Login with Amazon client id. Amazon Payments requires this for authentication of buyers even if Amazon is not added as a social authentication method
+* Merchant ID
+  * Your Amazon Payments merchant/seller id. See later in this guide on how to register for a payments account and/or login to sellercentral.amazon.com to retrieve your keys
+* AWS Access Key ID
+  * Your Amazon Marketplace Webservices access key. This can be found at sellercentral.amazon.com.
+* AWS Secret Access Key
+  * The companion secret key also found at Seller Central. See later in this guide for more information.
