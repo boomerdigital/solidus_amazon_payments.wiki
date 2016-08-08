@@ -1,3 +1,7 @@
 * [Home](https://github.com/boomerdigital/solidus_amazon_payments/wiki)
 * [User Guide](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide)
-  * About Amazon Login and Pay
+  * [About Amazon Login & Pay](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#about-amazon-login-and-pay)
+  * [Installing the Extension](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#installing-the-extension)
+  * [Registering your Site](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#registering-your-site)
+  * [Configuring the Extension](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-login-with-amazon)
+  * [Configuring Amazon Payments](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-amazon-payments)
