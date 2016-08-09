@@ -3,6 +3,7 @@
 * [Registering Your Site](#registering-your-site)
 * [Configuring the Extension](#configuring-login-with-amazon)
 * [Configuring Amazon Payments](#configuring-amazon-payments)
+* [Getting your Amazon keys from Seller Central](#getting-your-amazon-keys-from-seller-central)
 
 ## About Amazon Login and Pay
 The extension adds two components to your Spree Commerce installation:
@@ -166,3 +167,58 @@ These are:
   * Your Amazon Marketplace Webservices access key. This can be found at sellercentral.amazon.com.
 * AWS Secret Access Key
   * The companion secret key also found at Seller Central. See later in this guide for more information.
+
+
+## Getting your Amazon keys from Seller Central
+_Amazon Client ID_
+Lets start by getting your **AMAZON CLIENT ID**. Start by logging into your Seller Central account.
+
+From your Seller Central dashboard, make sure that ‘Login with Amazon’ is selected from the pull-down at the top of the screen.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530687/a20746b0-5e46-11e6-90c3-a556a99958c8.png)
+
+Under the **Web Settings** heading, you’ll find the **Client ID** and **Client Secret** (which you can reveal by clicking the **Show Secret** button).
+
+Copy the Client ID to the AMAZON CLIENT ID field into your Amazon Payment Method.
+
+_Amazon Merchant ID_
+From your Seller Central dashboard, select either **Amazon Payments Advanced (Production View)** option from the top pull-down.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530765/f418a502-5e46-11e6-981e-2176869b6e27.png)
+
+From the **Settings** menu in the upper-right, select **Integration Settings**.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530789/0ddc7400-5e47-11e6-995e-74aa5189b118.png)
+
+At the top of the page, you’ll see Your **Merchant ID**
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530812/2b1f2008-5e47-11e6-81bb-b8b929bf9035.png)
+
+Copy the Merchant ID into your Amazon Payment Method for AMAZON MERCHANT ID
+
+_Amazon MWS Access Key/Secret Key_
+
+Your **AMAZON MWS ACCESS KEY** and **AMAZON MWS SECRET KEY** are available from the same **Amazon Payments Advanced (Production View)** drop down option.
+From the top navigation bar of Seller Central, mouseover **Integration** on the left-hand side, and select **MWS Access Key** from the drop-down menu.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530872/6d9c239a-5e47-11e6-917d-06f7f34647cf.png)
+
+On this page, you’ll see Your **Access Key ID** and Your **Secret Access Key** (again, click +Show to reveal it). 
+Copy these values into your mazon Payment Method's fields for **MWS ACCESS KEY ID** and **MWS SECRET KEY** & save.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17530912/9c707a7c-5e47-11e6-92af-e2f6c1cda68a.png)
+
+
+Next log into Seller Central and select **Amazon Payments Advanced (Production View)** from the drop down.
+From the **Settings** menu in the upper-right, select **Integration Settings**.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531018/1f56a0e2-5e48-11e6-8aad-28fa03f4d7d6.png)
+
+In the _Instant Notification Settings_ section, click the **Edit** button.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531042/39e11e38-5e48-11e6-8130-3eab72618dd1.png)
+
+Paste the URL you copied into the **Merchant URL** field
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531063/53d0c370-5e48-11e6-99c6-b8e8372c529e.png)
+
