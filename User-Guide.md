@@ -4,7 +4,11 @@
 * [Configuring the Extension](#configuring-login-with-amazon)
 * [Configuring Amazon Payments](#configuring-amazon-payments)
 * [Getting your Amazon keys from Seller Central](#getting-your-amazon-keys-from-seller-central)
-
+* [Using the Login and Pay for Extension](#using-the-login-and-pay-for-extension)
+  * [Overview of the buyer experience](#overview-of-the-buyer-experience)
+  * [Login with Amazon](#login-with-amazon)
+  * [Pay with Amazon](#pay-with-amazon)
+ 
 ## About Amazon Login and Pay
 The extension adds two components to your Spree Commerce installation:
 * a **Login** module that allows customers to seamlessly register and login using their Amazon account.
@@ -222,3 +226,56 @@ Paste the URL you copied into the **Merchant URL** field
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17531063/53d0c370-5e48-11e6-99c6-b8e8372c529e.png)
 
+## Using the Login and Pay for Extension
+
+### Overview of the buyer experience
+
+Having Amazon’s Login and Pay for Spree Commerce on your site means that buyers who have an Amazon
+account can login to your site as registered users and/or pay with their Amazon account. Lets start by
+showing you how Login with Amazon is shown to your buyers
+
+### Login with Amazon
+
+With Amazon added as a social authentication method buyers will see the following when logging in.
+Specifically, the social authentication methods you have enabled will be shown under Sign in through one of
+these services
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531296/41f18864-5e49-11e6-97e7-4e4329f5b1c1.png)
+
+
+When a customer clicks the Amazon logo, they will be redirected to an Amazon sign in page where they will enter their Amazon credentials for their normal amazon.com account.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531319/548c60de-5e49-11e6-8d7d-152e618809ea.png)
+
+After logging in, they will be returned to the front page of your site, as a registered and logged in user.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531333/66068a60-5e49-11e6-8ed4-915167a8981f.png)
+
+In the backend, customer account are captured in the **Users** table. Buyers who login with Amazon have their email captured automatically regardless of if they complete a checkout.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531353/7ae081e8-5e49-11e6-9e17-08beb4d67f50.png)
+
+### Paying with Amazon
+When a buyer uses their Amazon account to purchase items on your Spree Commerce store, they will be able to quickly checkout using the addresses and payment methods already stored in their Amazon account. Lets see what that experience looks like.
+
+After adding some items to the cart, when buyers view the cart they will see a button for **Pay with Amazon**. The button may say Sandbox in the bottom right corner if **Test Mode** is enabled.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531384/9708a6b6-5e49-11e6-8616-a72ea21b1c74.png)
+
+After clicking the Pay with Amazon button, the buyer will be shown a pop-up where they can enter their credentials
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531416/bf2a6a12-5e49-11e6-88ff-ba1085f354bf.png)
+
+After logging in successfully, the buyer is taken to a screen to start the checkout where the Amazon Address Book widget and the Wallet widget are shown.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531431/d3726b3c-5e49-11e6-9c7e-a3f014663910.png)
+
+These widgets contain all payment methods and shipping addresses used by the buyer. Next, they click the **Save and Continue** button
+
+Next they confirm their shipping details
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531451/e9ff8d26-5e49-11e6-94d4-d9dfbc4dfd0c.png)
+
+Clicking **Save and Continue** again, where they are taken to the order summary page and can place the order. Notice the addresses from the Amazon widgets are displayed here.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17531479/fff8dea2-5e49-11e6-9da7-08be9fc4cddd.png)
