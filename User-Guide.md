@@ -4,7 +4,7 @@
 * [Configuring the Extension](#configuring-login-with-amazon)
 * [Configuring Amazon Payments](#configuring-amazon-payments)
 * [Getting your Amazon keys from Seller Central](#getting-your-amazon-keys-from-seller-central)
-* [Using the Login and Pay for Extension](#using-the-login-and-pay-for-extension)
+* [Using Login and Pay for this Extension](#using-login-and-pay-for-this-extension)
   * [Overview of the buyer experience](#overview-of-the-buyer-experience)
   * [Login with Amazon](#login-with-amazon)
   * [Pay with Amazon](#pay-with-amazon)
@@ -226,7 +226,7 @@ Paste the URL you copied into the **Merchant URL** field
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17531063/53d0c370-5e48-11e6-99c6-b8e8372c529e.png)
 
-## Using the Login and Pay for Extension
+## Using Login and Pay for this Extension
 
 ### Overview of the buyer experience
 
