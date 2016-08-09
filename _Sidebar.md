@@ -5,3 +5,4 @@
   * [Registering your Site](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#registering-your-site)
   * [Configuring the Extension](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-login-with-amazon)
   * [Configuring Amazon Payments](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-amazon-payments)
+  * [Getting Amazon Keys from Seller Central](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#getting-your-amazon-keys-from-seller-central)
