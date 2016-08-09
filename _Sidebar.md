@@ -6,3 +6,4 @@
   * [Configuring the Extension](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-login-with-amazon)
   * [Configuring Amazon Payments](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#configuring-amazon-payments)
   * [Getting Amazon Keys from Seller Central](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#getting-your-amazon-keys-from-seller-central)
+  *[Using Login and Pay](https://github.com/boomerdigital/solidus_amazon_payments/wiki/User-Guide#using-login-and-pay-for-this-extension)
